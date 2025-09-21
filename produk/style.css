@@ -1,0 +1,309 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    padding-top: 90px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: #10B981;
+    padding: 10px 0;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-logo {
+    display: flex;
+    gap: 1rem;
+}
+
+.navbar-logo p {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: white;
+}
+
+.navbar-link {
+    display: flex;
+    gap: 1rem;
+}
+
+.navbar-link a {
+    position: relative;
+    color: white;
+    padding-bottom: 2px;
+}
+
+.navbar-link a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.navbar-link a:hover::after {
+    transform: scaleX(1);
+}
+
+/* NAVBAR PRODUCT DROPDOWN */
+.dropdown a {
+    cursor: pointer;
+}
+
+.product-dropdown {
+    display: none;
+    background: #10B981;
+    position: absolute;
+    padding: 2rem 2rem;
+    /* border: 2px solid black; */
+    top: 55px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.dropdown:hover .product-dropdown{
+    display: block;
+}
+
+.product-dropdown ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 8px;
+    list-style: decimal;
+}
+
+.product-dropdown li {
+    list-style: none;
+}
+
+
+
+
+
+/* Product Detail Section */
+.product-detail {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+/* Product Hero Section */
+.detail-hero {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.detail-img img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.detail-text {
+    flex: 1;
+}
+
+.detail-text h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #111827;
+}
+
+.detail-text p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    color: gray;
+}
+
+.detail-text .btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: #10B981;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.detail-text .btn:hover {
+    background-color: #059669;
+}
+
+/* Product Info Section */
+.detail-info {
+    margin-bottom: 3rem;
+}
+
+.detail-info h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+
+.detail-info p {
+    margin-bottom: 1rem;
+    color: gray;
+}
+
+.detail-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.detail-info li {
+    margin-bottom: 0.5rem;
+    color: gray;
+}
+
+/* Product Pricing Section */
+.detail-price {
+    background: #f9fafb;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.detail-price h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.detail-price p {
+    margin-bottom: 1.5rem;
+    color: gray;
+}
+
+.detail-price .btn {
+    padding: 0.75rem 1.5rem;
+    background-color: #10B981;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.detail-price .btn:hover {
+    background-color: #059669;
+}
+
+/* Footer Section */
+.footer {
+    padding: 2rem 0;
+    background: #10B981;
+    color: white;
+}
+
+.footer h2 {
+    color: black;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.footer-brand {
+    font-size: 0.9rem;
+}
+
+.footer-logo {
+    display: flex;
+    align-self: flex-start;
+    gap: 1rem;
+}
+
+.footer-logo img {
+    width: 40px;
+}
+
+.logo-name {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: white;
+}
+ 
+.footer-links ul {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    list-style: none;
+
+}
+
+.footer-links a {
+    position: relative;
+    color: white;
+    padding-bottom: 2px;
+}
+
+.footer-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.footer-links a:hover::after {
+    transform: scaleX(1);
+}
+
+.footer-bottom {
+    margin-top: 2rem;
+    border-top: 1px solid white;
+    text-align: center;
+    padding-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    gap: 1rem;
+}
+
+.footer-social img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}

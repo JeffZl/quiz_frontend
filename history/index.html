@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/images/logo.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>GuardianShield Insurance</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="/home/index.html">
+                <div class="navbar-logo">
+                    <img src="/images/logo.svg" alt="logo">
+                    <p>GuardianShield Insurance</p>
+                </div>
+            </a>
+            <div class="navbar-link">
+                <a href="/home/index.html">Home</a>
+
+                <div class="dropdown">
+                    <a>Produk &#9662;</a>
+                    <div class="product-dropdown">
+                        <ul>
+                            <li><a href="/produk/kesehatan.html">🏥 Asuransi Kesehatan</a></li>
+                            <li><a href="/produk/mobil.html">
+                                🚗 Asuransi Mobil
+                            </a></li>
+                            <li><a href="/produk/jiwa.html">🛡️ Asuransi Jiwa</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="/sign-in/index.html">Login</a>
+                <a href="/sign-up/index.html">Sign Up</a>
+                <a href="/history/index.html">Histori Pembelian</a>
+                
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Section -->
+    <section class="history-section">
+        <h1>Histori Pembelian</h1>
+        <table class="history-table">
+            <thead>
+            <tr>
+                <th>Nama Produk</th>
+                <th>Jenis</th>
+                <th>Tanggal Pembelian</th>
+                <th>Harga</th>
+                <th>Status</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Asuransi Kesehatan</td>
+                <td>Kesehatan</td>
+                <td>15-09-2025</td>
+                <td>Rp2.500.000</td>
+                <td><span class="status paid">Lunas</span></td>
+            </tr>
+            <tr>
+                <td>Asuransi Mobil</td>
+                <td>Mobil</td>
+                <td>10-08-2025</td>
+                <td>Rp3.200.000</td>
+                <td><span class="status unpaid">Belum Lunas</span></td>
+            </tr>
+            <tr>
+                <td>Asuransi Jiwa</td>
+                <td>Jiwa</td>
+                <td>01-07-2025</td>
+                <td>Rp1.800.000</td>
+                <td><span class="status paid">Lunas</span></td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+</body>

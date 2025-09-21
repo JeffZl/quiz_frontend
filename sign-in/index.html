@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+     <link rel="icon" href="/images/logo.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>GuardianShield Insurance</title>
+</head>
+<body>
+    <!-- Navbar (Rencana) -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="/home/index.html">
+                <div class="navbar-logo">
+                    <img src="/images/logo.svg" alt="logo">
+                    <p>GuardianShield Insurance</p>
+                </div>
+            </a>
+            <div class="navbar-link">
+                <a href="/home/index.html">Home</a>
+
+                <div class="dropdown">
+                    <a>Produk &#9662;</a>
+                    <div class="product-dropdown">
+                        <ul>
+                            <li><a href="/produk/kesehatan.html">🏥 Asuransi Kesehatan</a></li>
+                            <li><a href="/produk/mobil.html">
+                                🚗 Asuransi Mobil
+                            </a></li>
+                            <li><a href="/produk/jiwa.html">🛡️ Asuransi Jiwa</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="/sign-in/index.html">Login</a>
+                <a href="/sign-up/index.html">Sign Up</a>
+                <a href="/history/index.html">Histori Pembelian</a>
+                
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Sign In -->
+    <div class="form-div">
+        <h1 id="h1-signin">Sign In</h1>
+        <form id="form-input">
+            <label for="email-input">Email:</label>
+            <input type="email" name="email" id="email-input" placeholder="Masukkan Email Anda">
+            <label for="password-input">Password:</label>
+            <input type="password" name="password" id="password-input" placeholder="Masukkan Password Anda">
+            <a href="/sign-up/index.html">Belum Punya Akun? <span>Daftar Sekarang!</span></a>
+            <button>Log In</button>
+            <p id="warning"></p>
+        </form>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

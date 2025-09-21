@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/images/logo.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>GuardianShield Insurance</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="/home/index.html">
+                <div class="navbar-logo">
+                    <img src="/images/logo.svg" alt="logo">
+                    <p>GuardianShield Insurance</p>
+                </div>
+            </a>
+            <div class="navbar-link">
+                <a href="/home/index.html">Home</a>
+
+                <div class="dropdown">
+                    <a>Produk &#9662;</a>
+                    <div class="product-dropdown">
+                        <ul>
+                            <li><a href="/produk/kesehatan.html">🏥 Asuransi Kesehatan</a></li>
+                            <li><a href="/produk/mobil.html">
+                                🚗 Asuransi Mobil
+                            </a></li>
+                            <li><a href="/produk/jiwa.html">🛡️ Asuransi Jiwa</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="/sign-in/index.html">Login</a>
+                <a href="/sign-up/index.html">Sign Up</a>
+                <a href="/history/index.html">Histori Pembelian</a>
+                
+            </div>
+        </div>
+    </nav>
+
+    <section class="form-section">
+        <h1>Beli Asuransi Kesehatan</h1>
+        <p>Isi data berikut untuk menghitung premi anda.</p>
+
+        <form class="form" id="form">
+            <label for="name">Nama Lengkap:</label>
+            <input type="text" id="name" required>
+            
+            <label for="birthdate">Tanggal Lahir:</label>
+            <input type="date" id="birthdate" required>
+
+            <label for="occupation">Pekerjaan:</label>
+            <input type="text" id="occupation" required>
+
+            <label for="smoking">Merokok:</label>
+            <div class="merokok-container">
+                <input type="radio" id="smokingY" name="smoking" value="yes">
+                <label for="smokingY">Ya</label>
+
+                <input type="radio" id="smokingN" name="smoking" value="no">
+                <label for="smokingN">Tidak</label>
+            </div>
+
+
+            <label for="hipertensi">Mempunyai Riwayat Hipertensi:</label>
+            <div class="hipertensi-container">
+                <input type="radio" id="hipertensiY" name="hipertensi" value="yes">
+                <label for="hipertensiY">Ya</label>
+
+                <input type="radio" id="hipertensiN" name="hipertensi" value="no">
+                <label for="hipertensiN">Tidak</label>
+            </div>
+
+            <label for="diabetes">Diabetes:</label>
+            <div class="diabetes-container">
+                <input type="radio" id="diabetesY" name="diabetes" value="yes">
+                <label for="diabetesY">Ya</label>
+
+                <input type="radio" id="diabetesN" name="diabetes" value="no">
+                <label for="diabetesN">Tidak</label>
+            </div>
+
+            <button type="submit" class="btn">Hitung Premi</button>
+        </form>
+    </section>
+    <script src="kesehatan.js"></script>
+</body>
